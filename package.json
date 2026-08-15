@@ -1,0 +1,15 @@
+{
+  "name": "smizox-uefn",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Site vitrine + store UEFN Smizox — version Render (Express)",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smizox UEFN — Verse & Asset Store</title>
+<meta name="description" content="Scripts Verse optimisés, assets UI et modèles 3D prêts à l'emploi pour vos maps UEFN.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="grid-bg"></div>
+
+<!-- ===== Loader ===== -->
+<div id="loader">
+  <img src="assets/logo.png" alt="Smizox UEFN">
+  <div class="brand">SMIZOX UEFN</div>
+</div>
+
+<!-- ===== Header ===== -->
+<header>
+  <div class="container nav-row">
+    <a href="#" class="brand-group" data-nav="home">
+      <img src="assets/logo.png" alt="Smizox UEFN">
+      <span class="brand">SMIZOX UEFN</span>
+    </a>
+    <nav class="links" id="navLinks">
+      <a href="#" data-nav="store">STORE</a>
+      <a href="#" data-nav="projects">PROJETS</a>
+      <a href="#" data-nav="partners">PARTENARIATS</a>
+      <a href="#" data-nav="vip" class="vip-link" id="vipLink">VIP</a>
+    </nav>
+    <div class="header-right">
+      <a class="btn btn-primary" id="discordBtn" href="#" target="_blank" rel="noopener">DISCORD</a>
+      <button class="icon-btn" id="ownerBtn" title="Espace propriétaire">⚙</button>
+      <button class="icon-btn mobile-toggle" id="mobileToggle" title="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- ===================================================== -->
+<!-- HOME -->
+<!-- ===================================================== -->
+<main class="view active" id="view-home">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span> DISPONIBLE POUR VOS PROJETS</span>
+        <h1>Market<em>Place</em></h1>
+        <p class="lead">Nous proposons des scripts Verse optimisés, des assets UI ainsi que des modèles 3D pour vos maps. De nouveautés seront ajoutées prochainement !</p>
+        <div class="hero-actions">
+          <a href="#" class="btn btn-primary" data-nav="store">EXPLORER LE STORE</a>
+          <a href="#" class="btn" data-nav="partners">SUR MESURE</a>
+        </div>
+      </div>
+      <div class="hero-frame" id="heroFrame">
+        <div class="placeholder" id="heroPlaceholder">
+          <span style="font-size:13px;">Aucune image ajoutée pour le moment.</span>
+          <span style="font-size:12px;">Ajoutez vos visuels depuis l'espace propriétaire.</span>
+        </div>
+        <div class="dots" id="heroDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker-wrap">
+    <div class="container">
+      <div class="ticker-track" id="tickerTrack"></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-title">VERSE & ASSET <span class="accent">STORE</span></div>
+          <div class="section-sub">Prêts à l'emploi pour vos maps.</div>
+        </div>
+        <a href="#" class="link-more" data-nav="store">Voir tout le catalogue →</a>
+      </div>
+      <div class="grid grid-3" id="storePreview"></div>
+    </div>
+  </section>
+
+  <section style="padding-top:0;">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-title">SHOWCASE / <span class="accent">NOS PROJETS</span></div>
+        </div>
+        <a href="#" class="link-more" data-nav="projects">Tous les projets →</a>
+      </div>
+      <div class="grid grid-4" id="projectsPreview"></div>
+    </div>
+  </section>
+
+  <section style="padding-top:0;">
+    <div class="container">
+      <div class="section-head" style="justify-content:center; text-align:center; flex-direction:column;">
+        <div class="section-title">FEEDBACK <span class="accent">PARTNERS</span></div>
+      </div>
+      <div class="grid grid-3" id="reviewsPreview"></div>
+      <div style="text-align:center; margin-top:26px;">
+        <button class="btn btn-primary" id="openReviewBtnHome">LAISSER UN AVIS</button>
+      </div>
+      <div class="contact-box">
+        <h3>CONTACT & RÉSEAUX</h3>
+        <p>Discutons de votre futur projet ou d'une opportunité de collaboration.</p>
+        <div class="contact-actions" id="contactActionsHome"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===================================================== -->
+<!-- STORE -->
+<!-- ===================================================== -->
+<section class="view" id="view-store">
+  <div class="container" style="padding-top:56px;">
+    <div class="section-head">
+      <div>
+        <div class="section-title">Le <span class="accent">Store</span></div>
+        <div class="section-sub">Tous les assets, scripts et outils disponibles.</div>
+      </div>
+    </div>
+    <div class="filter-bar" id="storeFilters"></div>
+    <div class="grid grid-3" id="storeGrid"></div>
+  </div>
+</section>
+
+<!-- ===================================================== -->
+<!-- PROJECTS -->
+<!-- ===================================================== -->
+<section class="view" id="view-projects">
+  <div class="container" style="padding-top:56px;">
+    <div class="section-head">
+      <div>
+        <div class="section-title">Nos <span class="accent">Projets</span></div>
+        <div class="section-sub">Un aperçu de nos réalisations sur UEFN.</div>
+      </div>
+    </div>
+    <div class="grid grid-4" id="projectsGrid"></div>
+  </div>
+</section>
+
+<!-- ===================================================== -->
+<!-- PARTNERS -->
+<!-- ===================================================== -->
+<section class="view" id="view-partners">
+  <div class="container" style="padding-top:56px;">
+    <div class="section-head" style="justify-content:center; text-align:center; flex-direction:column;">
+      <div class="section-title">FEEDBACK <span class="accent">PARTNERS</span></div>
+      <div class="section-sub">Ce que nos clients et partenaires disent de nous.</div>
+    </div>
+    <div class="grid grid-3" id="reviewsGrid"></div>
+    <div style="text-align:center; margin-top:26px;">
+      <button class="btn btn-primary" id="openReviewBtn">LAISSER UN AVIS</button>
+    </div>
+
+    <div class="contact-box">
+      <h3>CONTACT & RÉSEAUX</h3>
+      <p>Discutons de votre futur projet ou d'une opportunité de collaboration.</p>
+      <div class="contact-actions" id="contactActions"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================== -->
+<!-- VIP -->
+<!-- ===================================================== -->
+<section class="view" id="view-vip">
+  <div class="container" style="padding-top:56px;">
+    <div id="vipContent">
+      <div class="vip-locked">
+        <h2>Accès réservé</h2>
+        <p>Cet onglet est réservé aux membres possédant le rôle dédié sur notre serveur Discord.</p>
+        <br>
+        <button class="btn btn-primary" id="vipDiscordBtn">SE CONNECTER AVEC DISCORD</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================== -->
+<!-- OWNER ADMIN -->
+<!-- ===================================================== -->
+<section class="view" id="view-owner">
+  <div class="container" style="padding-top:56px;">
+    <div class="section-head">
+      <div>
+        <div class="section-title">Espace <span class="accent">Propriétaire</span></div>
+        <div class="section-sub">Gérer les images, le store, les projets, les annonces, le VIP et les avis.</div>
+      </div>
+      <button class="btn" id="ownerLogoutBtn">Déconnexion</button>
+    </div>
+
+    <div class="owner-tabs">
+      <button class="owner-tab-btn active" data-tab="hero">Image d'accueil</button>
+      <button class="owner-tab-btn" data-tab="store">Store</button>
+      <button class="owner-tab-btn" data-tab="projects">Projets</button>
+      <button class="owner-tab-btn" data-tab="announcements">Annonces</button>
+      <button class="owner-tab-btn" data-tab="vip">VIP</button>
+      <button class="owner-tab-btn" data-tab="reviews">Avis</button>
+    </div>
+
+    <div class="owner-panel-section active" id="tab-hero">
+      <p class="section-sub" style="margin-bottom:16px;">Glissez vos images ici (ou cliquez pour parcourir). Elles défileront automatiquement dans le cadre de la page d'accueil.</p>
+      <div class="hero-drop-grid" id="heroThumbs"></div>
+      <div class="dropzone" id="heroDropzone">
+        <input type="file" id="heroFileInput" accept="image/*" multiple>
+        <div class="dz-text">📷 Glissez une ou plusieurs images ici, ou cliquez pour parcourir</div>
+        <div class="dz-hint">JPG / PNG / WebP — 3,5 Mo max par image</div>
+      </div>
+      <div class="upload-progress" id="heroUploadStatus"></div>
+    </div>
+
+    <div class="owner-panel-section" id="tab-store">
+      <button class="btn btn-primary" id="addStoreItemBtn" style="margin-bottom:18px;">+ Ajouter un article</button>
+      <div id="storeAdminList"></div>
+    </div>
+
+    <div class="owner-panel-section" id="tab-projects">
+      <button class="btn btn-primary" id="addProjectBtn" style="margin-bottom:18px;">+ Ajouter un projet</button>
+      <div id="projectsAdminList"></div>
+    </div>
+
+    <div class="owner-panel-section" id="tab-announcements">
+      <button class="btn btn-primary" id="addAnnouncementBtn" style="margin-bottom:18px;">+ Ajouter une annonce</button>
+      <div id="announcementsAdminList"></div>
+    </div>
+
+    <div class="owner-panel-section" id="tab-vip">
+      <button class="btn btn-primary" id="addVipBtn" style="margin-bottom:18px;">+ Ajouter un contenu VIP</button>
+      <div id="vipAdminList"></div>
+    </div>
+
+    <div class="owner-panel-section" id="tab-reviews">
+      <p class="section-sub" style="margin-bottom:16px;">Les avis sont déposés par les visiteurs. Vous pouvez supprimer les indésirables.</p>
+      <div id="reviewsAdminList"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">© <span id="year"></span> Smizox UEFN — Tous droits réservés.</div>
+</footer>
+
+<!-- ===================================================== -->
+<!-- MODALS -->
+<!-- ===================================================== -->
+
+<div class="modal-overlay" id="ownerLoginModal">
+  <div class="modal">
+    <button class="modal-close" data-close="ownerLoginModal">×</button>
+    <h3>Connexion propriétaire</h3>
+    <div class="field">
+      <label>Mot de passe</label>
+      <input type="password" id="ownerPasswordInput" placeholder="••••••••">
+    </div>
+    <p id="ownerLoginError" style="color:#f87171; font-size:13px; display:none;"></p>
+    <button class="btn btn-primary" id="ownerLoginSubmit" style="width:100%;">Se connecter</button>
+  </div>
+</div>
+
+<div class="modal-overlay" id="reviewModal">
+  <div class="modal">
+    <button class="modal-close" data-close="reviewModal">×</button>
+    <h3>Laisser un avis</h3>
+    <div class="form-row">
+      <div class="field"><label>Nom</label><input id="reviewName" placeholder="Votre pseudo"></div>
+      <div class="field"><label>Rôle / structure</label><input id="reviewRole" placeholder="Ex : Créateur, Studio X"></div>
+    </div>
+    <div class="field">
+      <label>Note</label>
+      <select id="reviewRating">
+        <option value="5">★★★★★</option>
+        <option value="4">★★★★☆</option>
+        <option value="3">★★★☆☆</option>
+        <option value="2">★★☆☆☆</option>
+        <option value="1">★☆☆☆☆</option>
+      </select>
+    </div>
+    <div class="field"><label>Votre avis</label><textarea id="reviewText" placeholder="Partagez votre expérience..."></textarea></div>
+    <button class="btn btn-primary" id="submitReviewBtn" style="width:100%;">Publier l'avis</button>
+  </div>
+</div>
+
+<div class="modal-overlay" id="itemModal">
+  <div class="modal">
+    <button class="modal-close" data-close="itemModal">×</button>
+    <div id="itemModalBody"></div>
+  </div>
+</div>
+
+<!-- generic editor modal used by owner panel for store/projects/announcements/vip -->
+<div class="modal-overlay" id="editorModal">
+  <div class="modal">
+    <button class="modal-close" data-close="editorModal">×</button>
+    <h3 id="editorTitle">Éditer</h3>
+    <div id="editorFields"></div>
+    <button class="btn btn-primary" id="editorSaveBtn" style="width:100%;">Enregistrer</button>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
